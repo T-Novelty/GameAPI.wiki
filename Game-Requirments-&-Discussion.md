@@ -1,6 +1,6 @@
-Game API Requirements
+### Game API Requirements
   
- ##Profile & Game Manangement API's
+ ## Profile & Game Manangement API's
   * user registration (using address and clubcard)
   * user login
   * score card and user chart
